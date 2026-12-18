@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consulta Fácil CEP</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="card">
+    <header>
+      <h1>Consulta Fácil CEP</h1>
+      <p>Encontre endereços brasileiros pelo código postal.</p>
+    </header>
+    <form id="form-cep" novalidate>
+      <label for="cep">CEP</label>
+      <input id="cep" type="text" inputmode="numeric"
+        placeholder="00000-000" autocomplete="postal-code"
+        aria-describedby="ajuda" required>
+      <small id="ajuda">Digite oito dígitos, com ou sem hífen.</small>
+      <button id="consultar" type="submit">Consultar endereço</button>
+      <button id="limpar" type="reset" class="secundario">Limpar consulta</button>
+    </form>
+    <p id="mensagem" role="status" aria-live="polite"></p>
+    <section id="resultado" hidden>
+      <h2>Endereço encontrado</h2>
+      <dl>
+        <div><dt>CEP</dt><dd id="r-cep"></dd></div>
+        <div><dt>Logradouro</dt><dd id="r-logradouro"></dd></div>
+        <div><dt>Bairro</dt><dd id="r-bairro"></dd></div>
+        <div><dt>Município</dt><dd id="r-localidade"></dd></div>
+        <div><dt>UF</dt><dd id="r-uf"></dd></div>
+        <div><dt>Código IBGE</dt><dd id="r-ibge"></dd></div>
+        <div><dt>DDD</dt><dd id="r-ddd"></dd></div>
+      </dl>
+      <button id="copiar" type="button" class="secundario">Copiar endereço</button>
+      <p id="aviso-copia" role="status"></p>
+    </section>
+    <footer>Fonte: <a href="https://viacep.com.br/" target="_blank"
+       rel="noopener noreferrer">ViaCEP</a></footer>
+       <p>
+  Projeto educacional de desenvolvimento web.
+</p>
+  </main>
+</body>
+</html>
